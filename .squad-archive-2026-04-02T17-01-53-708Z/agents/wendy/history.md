@@ -1,0 +1,13 @@
+📌 Imported from squad-export on 2026-04-02T16:51:20.537Z. Portable knowledge carried over; project learnings from previous project preserved below.
+
+# Project Context
+
+- **Owner:** Oliver Baylis
+- **Project:** squad
+- **Stack:** Multi-project architecture-first operating model
+- **Created:** 2026-04-02
+
+## Learnings
+
+- Advisory role only: provide testability, observability, and quality-risk evidence.
+- Significant design decisions require human stage-gate approval prior to execution planning.
